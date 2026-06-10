@@ -45,7 +45,11 @@
 }
 
 .countdown {
-  width: 100px;
+  width: 107px;
+
+  &:first-child {
+    direction: rtl;
+  }
 
   @media screen and (max-width: 1280px) {
     width: auto;
